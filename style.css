@@ -1,0 +1,81 @@
+body{background-color: gray;
+}
+.footer{
+    height: 100px; 
+   
+    margin-bottom: 10px; }
+ .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Разделяем карточки по доступному пространству */
+}
+
+.card {
+    border: 1px solid #ccc; /* Обводка карточки */
+    border-radius: 5px; /* Скруглённые углы */
+    padding: 10px; /* Отступы внутри карточки */
+    margin: 10px; /* Отступы между карточками */
+    width: calc(45% - 20px); /* Ширина карточки с учётом отступов */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Тень */
+    text-align: center; /* Центрируем текст внутри карточки */
+}
+button{
+    width:50px;
+    height: 25px;
+    color:white;
+    background: #000;}
+
+.card img {
+    max-width: 100%; /* Адаптивное изображение */
+    height: auto; /* Соотношение сторон */
+}
+img:hover {
+    transform: scale(1.05);}
+    image{height: 80px; 
+        margin-bottom: 10px;}  
+footer {
+    background-color: #333;     color: white; 
+    padding: 20px 0;}
+    .footer-wrapper {
+    max-width: 1200px; 
+    margin: 0 auto; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.footer-menu ul {
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    display: flex; 
+}
+
+.footer-menu li {
+    margin: 0 15px; 
+}
+
+.footer-menu a {
+    color: white; 
+    text-decoration: none;
+}
+
+.footer-menu a:hover {
+    text-decoration: underline; 
+}
+
+.contact-info {
+    text-align: right; 
+}
+.inline-list {
+    display: flex;
+    flex-wrap: wrap; /* Позволяет списку переноситься на следующую строку */
+    list-style: none; /* Убираем маркеры */
+    padding: 0; /* Убираем отступы */
+    margin: 0; /* Убираем внешние отступы */
+}
+
+.inline-list li {
+    margin-right: 20px; /* Добавляем отступ между пунктами */
+    margin-bottom: 10px; /* Добавляем отступ снизу, если элементы переносятся */
+}
